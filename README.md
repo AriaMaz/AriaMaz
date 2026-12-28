@@ -1,1 +1,1 @@
-[![Codex token activity. Lifetime tokens 105.1B. Peak tokens 3.7B. Longest task 1d 19h. Longest streak 134 days. Current streak 134 days. Explore daily totals.](./assets/token-activity.svg)](https://raw.githubusercontent.com/AriaMaz/AriaMaz/main/assets/token-activity.svg#explore)
+[![Codex token activity. Lifetime tokens 107.7B. Peak tokens 3.8B. Longest task 1d 19h. Longest streak 135 days. Current streak 135 days. Explore daily totals.](./assets/token-activity.svg)](https://raw.githubusercontent.com/AriaMaz/AriaMaz/main/assets/token-activity.svg#explore)
